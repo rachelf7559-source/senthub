@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Emperor Warman - ScentHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">ScentHub</h2>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Cart 🛒</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <main class="product-page">
+
+        <!-- PRODUCT IMAGE -->
+
+        <div class="product-image">
+
+            <img
+                src="e82b006b6a6a0e673c819f46af1570dc.jpg"
+                alt="Emperor Warman">
+
+        </div>
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <div class="product-info">
+
+            <h1>Emperor Warman</h1>
+
+            <!-- RATING -->
+
+            <div class="rating">
+
+                ⭐⭐⭐⭐⭐
+
+                <span>4.9 (32 reviews)</span>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <h2>$170.00</h2>
+
+
+            <!-- DESCRIPTION -->
+
+            <p>
+                Discover the rich and sophisticated fragrance of
+                Emperor Warman. A luxurious scent created for
+                confidence, elegance and unforgettable moments.
+            </p>
+
+
+            <!-- PRODUCT DETAILS -->
+
+            <h3>Product Details</h3>
+
+            <ul>
+
+                <li>Long-lasting fragrance</li>
+
+                <li>Premium quality perfume</li>
+
+                <li>Elegant and sophisticated scent</li>
+
+                <li>Suitable for men and women</li>
+
+                <li>100ml bottle</li>
+
+            </ul>
+
+
+            <!-- ADD TO CART -->
+
+            <button class="add-cart" onclick="addToCart()">
+
+                Add to Shopping Cart 🛒
+
+            </button>
+
+
+            <!-- CART MESSAGE -->
+
+            <p id="cart-message"></p>
+
+        </div>
+
+    </main>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section class="reviews">
+
+        <h2>Customer Reviews</h2>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Daniella</strong>
+
+            <p>
+                Emperor Warman smells incredible.
+                It has a rich and elegant scent.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Domnnic</strong>
+
+            <p>
+                The fragrance lasts for hours and
+                I receive compliments every time I wear it.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Jenifer</strong>
+
+            <p>
+                Very classy and luxurious.
+                I absolutely love this perfume.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function addToCart() {
+
+            localStorage.setItem(
+                "cartProduct",
+                "Emperor Warman"
+            );
+
+            document.getElementById("cart-message").innerText =
+                "✓ Emperor Warman has been added to your shopping cart!";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

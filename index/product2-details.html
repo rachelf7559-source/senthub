@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Santal Dore - ScentHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">ScentHub</h2>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Cart 🛒</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+    <main class="product-page">
+
+        <!-- PRODUCT IMAGE -->
+        <div class="product-image">
+
+            <img 
+                src="7ba4a7abbba138811b12d48388a49868.jpg"
+                alt="Santal Dore">
+
+        </div>
+
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-info">
+
+            <h1>Creed</h1>
+
+
+            <!-- RATING -->
+            <div class="rating">
+
+                ⭐⭐⭐⭐⭐
+
+                <span>4.8 (24 reviews)</span>
+
+            </div>
+
+
+            <!-- PRICE -->
+            <h2>$135.00</h2>
+
+
+            <!-- DESCRIPTION -->
+            <p>
+                Experience the luxurious and elegant scent of
+                Santal Dore. This beautiful fragrance combines
+                warm sandalwood, rich amber and smooth vanilla
+                to create a sophisticated scent that lasts all day.
+            </p>
+
+
+            <!-- PRODUCT DETAILS -->
+            <h3>Product Details</h3>
+
+            <ul>
+
+                <li>Long-lasting fragrance</li>
+
+                <li>Premium quality perfume</li>
+
+                <li>Sandalwood, Amber and Vanilla</li>
+
+                <li>Suitable for men and women</li>
+
+                <li>50ml bottle</li>
+
+            </ul>
+
+
+            <!-- ADD TO CART BUTTON -->
+            <button class="add-cart" onclick="addToCart()">
+
+                Add to Shopping Cart 🛒
+
+            </button>
+
+
+            <!-- CART MESSAGE -->
+            <p id="cart-message"></p>
+
+        </div>
+
+    </main>
+
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="reviews">
+
+        <h2>Customer Reviews</h2>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ wisdom</strong>
+
+            <p>
+                The sandalwood scent is beautiful.
+                Very classy and long-lasting!
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ vincent</strong>
+
+            <p>
+                Santal Dore smells amazing.
+                I really love the combination of amber and vanilla.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ victor</strong>
+
+            <p>
+                A beautiful fragrance and the bottle
+                looks very luxurious.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function addToCart() {
+
+            localStorage.setItem(
+                "cartProduct",
+                "Santal Dore"
+            );
+
+            document.getElementById("cart-message").innerText =
+                "✓ Santal Dore has been added to your shopping cart!";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

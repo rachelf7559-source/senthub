@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Perfume store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <nav class="navbar">
+        <h2 class="logo">ScentHub</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="cart1.html">Cart</a></li>
+        </ul>
+    </nav>
+    </head>
+
+    <body>
+        <!--HERO SECTION-->
+            <section class="hero">
+                <div class="overlay">
+                    <section id="shop">
+                        <!--your product cards-->
+                    </section>
+                </div>
+                <!--NAVBAR-->
+                <nav class="nav">
+                    <h2 class="logo">Perfume</h2>
+                    <div class="link">
+                        <a href="#"Home></a>
+                        <a href="#"shop></a>
+                        <a href="#"contact></a>
+                        <a href="#"cart1></a>
+                    </div>
+                </nav>
+            </section>
+
+                <!--HERO CONTENT-->
+                <div class="hero-content">
+                    <div class="hero-text">
+                <h1 class="hero-title"> Discover your signature scent</h1>
+                <p>Luxury Fragrance Crafted For Confidence</p>
+                    <button class="shop-btn"> SHOP NOW </button>
+                    </div> 
+                </div>
+                </nav>
+            </section>
+
+            <!--PRODUCTS-->
+                <section class="products-section">
+                    <div class="section-header">
+                        <!--your product card-->
+                <h1> Featured Fragrance</h1>
+                <h2>Our Best Sellers</h2>
+            <a href="#">VIEW ALL FRAGRANCE</a>
+                    </div>
+                </section>
+                <div class="product-row">
+                    <div class="product-card">
+                        <img src="2c0904aed6688401670f8921b29af288.jpg" alt="">
+                        <h4>Sauvage Dior </h4>
+                        <p>Savage. Peony. Musk</p>
+                        <div class="price-row">
+                        <span>Price: $126.00</span>
+                        <button><button onclick="addToCart(this, 'Sauvage Dior', 126.00)">
+    Add To Cart
+</button>Add To Cart</button>
+                        </div>
+                    </div>
+                            <div class="product-card">
+                        <img src="7224d5d800a288d9b6cec88c806bda99.jpg" alt="">
+                        <h4>Santal Dore'</h4>
+                        <p>Sandalwood. Amber.Vanilla</p>
+                        <div class="price-row">
+                            <span>Price: $135.00</span>
+                        <button><button onclick="addToCart(this, 'Santal Doré', 135.00)">
+    Add To Cart
+</button>Add To Cart </button>
+                        </div>
+                        </div>
+                        <div class="product-card">
+                        <img src="e82b006b6a6a0e673c819f46af1570dc.jpg" alt="">
+                        <h4>Emperior warman perfume</h4>
+                        <p>Bargamot. Iris. Vetiver</p>
+                        <div class="price-row">
+                            <span>Price: $170.00</span>
+                        <button><button onclick="addToCart(this, 'Emperor Warman Perfume', 170.00)">
+    Add To Cart
+</button>Add To Cart</button>
+                        </div>
+                    </div>
+                        <div class="product-card">
+                        <img src="ad4b3f782bf0134e15746453c9dd52aa.jpg" alt="">
+                        <h4>9pm perfume</h4>
+                        <p>OUD. Patcholi. Leather</p>
+                        <div class="price-row">
+                            <span>Price: $155.00</span>
+                            <button><button onclick="addToCart(this, '9PM Perfume', 155.00)">
+    Add To Cart
+</button>Add To cart</button>
+                        </div>
+                        </div>
+                        <div class="product-card">
+                            <img src="ca017483b8f5e65b3dbd866c69683dc4.jpg" alt="">
+                            <h4>Boss</h4>
+                            <p>Crisp apple. cinnamon</p>
+                            <div class="price-row">
+                                <span>Price: $172.90</span>
+                                <button><button onclick="addToCart(this, 'Boss', 172.90)">
+    Add To Cart
+</button>Add To Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img src="7ba4a7abbba138811b12d48388a49868.jpg" alt="">
+                            <h4>Creed</h4>
+                            <p>Sandalwood. Oakmoss</p>
+                            <div class="price-row">
+                                <span>price: $187.95</span>
+                                <button>Add To Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img src="86293d27041bf1d61f59f5ab6d593ff2.jpg" alt="">
+                            <h4>Bleu De' Chanel</h4>
+                            <p>Cedar. Sandalwood</p>
+                            <div class="price-row">
+                                <span>price: $143.99</span>
+                                <button>Add To Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card">
+                            <img src="d54e3657638e6834158cd11a71048e33.jpg" alt="">
+                            <h4>Lanuit De L'Homme</h4>
+                            <p>Linaloo. Coumarin. </p>
+                            <div class="price-row">
+                                <span>price: $166.00</span>
+                                <button> Add To Cart</button>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="video-section">
+                        <video src="pinterest__1786107390665_720x1280.mp4" autoplay muted controls></video>
+                        <video src="pinterest__1786365321494_720x1280.mp4" autoplay muted loop controls></video>
+                        <video src="pinterest__1786107429648_Dior Sauvage for Men 1080x1920.mp4" autoplay muted loop controls></video>
+                    </section>
+                        <section class="reviews">
+                            <h2>What Our Customers Say</h2>
+                            <div class="review-container">
+                                <div class="review">
+                                    <p>"This Perfume Smells Amazing! I get compliments every day."</p>
+                                    <h4>-Sarah K.</h4>
+                                </div>
+                                <div class="review">
+                                    <p>"Long lasting fragrance. Totally worth the price!"</p>
+                                    <h4>- James l.</h4>
+                                </div>
+                                <div class="review">
+                                    <p>"Packaging is beautiful and delivery was fast."</p>
+                                    <h4>-Anita M.</h4>
+                                </div>
+                            </div>
+                        </section>    <script src="script.js"></script>
+
+</body>
+</html>
+
+            
+    </body>
+                </div><br><br>
+                <div class="spring">
+
+                </div>                        
+                    </body>

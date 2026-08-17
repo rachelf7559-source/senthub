@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart - ScentHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PAYSTACK -->
+    <script src="https://js.paystack.co/v2/inline.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">ScentHub</h2>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="home.html">Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+                    Cart 🛒
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- CART -->
+
+    <section class="cart-section">
+
+        <h1>Shopping Cart 🛒</h1>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+
+            <h2>
+                Total:
+                ₦<span id="cart-total">0</span>
+            </h2>
+
+        </div>
+
+
+        <!-- CHECKOUT -->
+
+        <div class="checkout-box">
+
+            <h2>Checkout & Pay</h2>
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Your full name"
+            >
+
+            <input
+                type="email"
+                id="customer-email"
+                placeholder="Your email address"
+            >
+
+            <button
+                class="checkout-button"
+                onclick="checkout()"
+            >
+                Checkout & Pay 💳
+            </button>
+
+            <p id="payment-message"></p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

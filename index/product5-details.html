@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>9PM Perfume - ScentHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">ScentHub</h2>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Cart 🛒</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <main class="product-page">
+
+        <!-- PRODUCT IMAGE -->
+
+        <div class="product-image">
+
+            <img
+                src="ad4b3f782bf0134e15746453c9dd52aa.jpg"
+                alt="9PM Perfume">
+
+        </div>
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <div class="product-info">
+
+            <h1>9PM Perfume</h1>
+
+
+            <!-- RATING -->
+
+            <div class="rating">
+
+                ⭐⭐⭐⭐⭐
+
+                <span>4.9 (31 reviews)</span>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <h2>$155.00</h2>
+
+
+            <!-- DESCRIPTION -->
+
+            <p>
+                Discover the bold and unforgettable scent of
+                9PM Perfume. A rich and luxurious fragrance
+                designed to leave a lasting impression.
+            </p>
+
+
+            <!-- PRODUCT DETAILS -->
+
+            <h3>Product Details</h3>
+
+            <ul>
+
+                <li>Long-lasting fragrance</li>
+
+                <li>Premium quality perfume</li>
+
+                <li>Oud, Patchouli and Leather notes</li>
+
+                <li>Suitable for evening occasions</li>
+
+                <li>100ml bottle</li>
+
+            </ul>
+
+
+            <!-- ADD TO CART -->
+
+            <button class="add-cart" onclick="addToCart()">
+
+                Add to Shopping Cart 🛒
+
+            </button>
+
+
+            <!-- CART MESSAGE -->
+
+            <p id="cart-message"></p>
+
+        </div>
+
+    </main>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section class="reviews">
+
+        <h2>Customer Reviews</h2>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Daniel</strong>
+
+            <p>
+                This fragrance smells incredible.
+                It is perfect for nights out!
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Henry</strong>
+
+            <p>
+                Very strong and long-lasting.
+                I get compliments whenever I wear it.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Grace</strong>
+
+            <p>
+                I love the rich scent.
+                Definitely one of my favorites.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function addToCart() {
+
+            localStorage.setItem(
+                "cartProduct",
+                "9PM Perfume"
+            );
+
+            document.getElementById("cart-message").innerText =
+                "✓ 9PM Perfume has been added to your shopping cart!";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

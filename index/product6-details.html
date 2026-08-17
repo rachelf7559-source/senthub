@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Fragrance - ScentHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <h2 class="logo">ScentHub</h2>
+
+        <ul class="nav-links">
+
+            <li><a href="home.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li><a href="#">Cart 🛒</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <main class="product-page">
+
+        <!-- PRODUCT IMAGE -->
+
+        <div class="product-image">
+
+            <img
+                src="ca017483b8f5e65b3dbd866c69683dc4.jpg"
+                alt="Premium Fragrance">
+
+        </div>
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <div class="product-info">
+
+            <h1>Boss
+            </h1>
+
+
+            <!-- RATING -->
+
+            <div class="rating">
+
+                ⭐⭐⭐⭐⭐
+
+                <span>4.8 (27 reviews)</span>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <h2>$172.00</h2>
+
+
+            <!-- DESCRIPTION -->
+
+            <p>
+                Discover the beautiful and luxurious scent of
+                Premium Fragrance. A smooth and elegant perfume
+                created for those who want to leave a memorable
+                impression.
+            </p>
+
+
+            <!-- PRODUCT DETAILS -->
+
+            <h3>Product Details</h3>
+
+            <ul>
+
+                <li>Long-lasting fragrance</li>
+
+                <li>Premium quality perfume</li>
+
+                <li>Fresh, smooth and luxurious scent</li>
+
+                <li>Suitable for men and women</li>
+
+                <li>50ml bottle</li>
+
+            </ul>
+
+
+            <!-- ADD TO CART -->
+
+            <button class="add-cart" onclick="addToCart()">
+
+                Add to Shopping Cart 🛒
+
+            </button>
+
+
+            <!-- CART MESSAGE -->
+
+            <p id="cart-message"></p>
+
+        </div>
+
+    </main>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section class="reviews">
+
+        <h2>Customer Reviews</h2>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Sarah</strong>
+
+            <p>
+                This perfume smells beautiful and
+                lasts for a very long time.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Divine</strong>
+
+            <p>
+                A very smooth and elegant fragrance.
+                I really enjoy wearing it.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <strong>⭐⭐⭐⭐⭐ Judit</strong>
+
+            <p>
+                The scent is amazing and the bottle
+                looks very premium.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function addToCart() {
+
+            localStorage.setItem(
+                "cartProduct",
+                "Premium Fragrance"
+            );
+
+            document.getElementById("cart-message").innerText =
+                "✓ Premium Fragrance has been added to your shopping cart!";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
